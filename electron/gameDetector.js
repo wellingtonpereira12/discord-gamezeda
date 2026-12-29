@@ -352,7 +352,8 @@ class GameDetector extends EventEmitter {
       if (desktopCapturer && typeof desktopCapturer.getSources === 'function') {
         const sources = await desktopCapturer.getSources({
           types: ['window'],
-          thumbnailSize: { width: 1, height: 1 },
+          // 0x0: só os títulos. Com 1x1 o Electron captura cada janela e vaza memória da GPU a cada consulta.
+          thumbnailSize: { width: 0, height: 0 },
           fetchWindowIcons: false
         });
         return sources.map(s => (s.name || '').trim()).filter(Boolean);
