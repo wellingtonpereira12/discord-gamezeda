@@ -58,7 +58,7 @@ import {
   loadOrUpdateWatchPartyPlayer,
   stopWatchPartyVideo
 } from './js/modules/watchParty.js?v=20261011_v1.6.2';
-import { setupDesktopClient } from './js/modules/desktopClient.js?v=20261027_v1.6.14';
+import { setupDesktopClient } from './js/modules/desktopClient.js?v=20261229_v1.6.15';
 import {
   initGuilds,
   renderGuildsList,
